@@ -95,6 +95,13 @@ tensorboard --logdir ~/generative-recommenders/exps/ml-20m-l200/ --port 24001 --
 
 ## 10. Experimental Highlights
 
+![FuXi-beta public and industrial results](docs/assets/fuxi-beta-main-results.png)
+
+![FuXi-beta ablation and compatibility results](docs/assets/fuxi-beta-ablation-results.png)
+
+The paper tables above make the lightweight accuracy-cost tradeoff visible: FuXi-beta is compared with FuXi-alpha/HSTU/SASRec variants, then analyzed through attention and compatibility ablations.
+
+
 FuXi-beta is positioned as a lightweight successor to heavier generative recommendation models. The code includes both FuXi-alpha and FuXi-beta components for direct architectural comparison.
 
 | Finding | Paper evidence | Takeaway |
@@ -127,5 +134,6 @@ If you find FuXi-beta useful, please cite:
 
 ## 13. Contact
 
-- First author: Yufei Ye.
+- First author: Yufei Ye (`aboluo2003@mail.ustc.edu.cn`).
+- Corresponding authors: Hao Wang (`wanghao3@ustc.edu.cn`), Yong Liu (`liu.yong6@huawei.com`), Defu Lian (`liandefu@ustc.edu.cn`), and Enhong Chen (`cheneh@ustc.edu.cn`).
 - Repository questions: please open a GitHub issue in this repository.
