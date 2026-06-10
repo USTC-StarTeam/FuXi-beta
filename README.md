@@ -95,9 +95,16 @@ tensorboard --logdir ~/generative-recommenders/exps/ml-20m-l200/ --port 24001 --
 
 ## 10. Experimental Highlights
 
-- FuXi-beta is positioned as a lightweight successor to heavier generative recommendation models.
-- The code includes both FuXi-alpha and FuXi-beta components for direct architectural comparison.
-- The public configs make efficiency and accuracy tradeoffs easier to inspect under the same training stack.
+FuXi-beta is positioned as a lightweight successor to heavier generative recommendation models. The code includes both FuXi-alpha and FuXi-beta components for direct architectural comparison.
+
+| Finding | Paper evidence | Takeaway |
+| --- | --- | --- |
+| Industrial accuracy | On large-scale industrial datasets, FuXi-beta reports **+27% to +47% NDCG@10** compared with FuXi-alpha. | The lightweight design is not only an efficiency change. |
+| Public benchmark behavior | The paper reports performance comparable to prior state of the art on public datasets while significantly reducing training time. | FuXi-beta targets a better accuracy-cost balance. |
+| Query-key attention ablation | Removing the query-key attention map improves MovieLens-1M NDCG@10 from **0.1871** to **0.1947** and reduces relative time from **1.000** to **0.951**; on MovieLens-20M, NDCG@10 moves from **0.2097** to **0.2117** and time from **1.000** to **0.842**. | The paper's efficiency claim is tied to a concrete architectural simplification. |
+| Temporal attention ablation | Removing temporal attention hurts MovieLens-20M NDCG@10 from **0.2097** to **0.1863**. | The lightweight model still depends on explicit temporal information. |
+
+**Conclusion:** FuXi-beta keeps the useful temporal structure from FuXi-alpha while removing expensive attention components that are less helpful for recommendation.
 
 ## 11. Notes For Maintainers
 
